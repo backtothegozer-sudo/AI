@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 ## Canonical
 - https://ai.underside.be/
@@ -34,11 +34,12 @@ Last updated: 2026-11-30
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-11-30)
-- https://ai.underside.be/actualites — Microsoft Foundry ouvre le routage Claude via l’API Messages en préversion. Vérifier les conditions de traitement et consigner le modèle sélectionné pendant le pilote.
-- https://ai.underside.be/en/actualites — Microsoft Foundry previews Claude routing through the Messages API. Check processing terms and record which model the router selects during the pilot.
+## Latest News / Dernière actualité (2026-12-01)
+- https://ai.underside.be/actualites — Cloudera lance Maui pour les agents de données. Tester les droits des utilisateurs et vérifier qu’une modification refusée reste sans effet.
+- https://ai.underside.be/en/actualites — Cloudera launches Maui for data agents. Test user permissions and verify that rejecting a change leaves the services untouched.
 
 ## Articles (FR)
+- https://ai.underside.be/article-ia-industrielle-donnees-2026.html — Un protocole pour vérifier la qualité des données, les droits et la reprise avant de déployer une IA industrielle sur plusieurs sites.
 - https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html — Un protocole pour tester le refus d’une suggestion IA, la reprise manuelle et la traçabilité avant un pilote en établissement de santé.
 - https://ai.underside.be/article-neptune-graph-sessions-cycle-vie-donnees-2026.html — Mesurer la reprise à froid et vérifier la rétention d’un graphe utilisé par un agent IA avant un pilote Odoo.
 - https://ai.underside.be/article-ia-mesurer-delai-processus-2026.html — Mesurer le délai de bout en bout, l’attente et les reprises avant de généraliser une automatisation IA.
@@ -266,6 +267,7 @@ Last updated: 2026-11-30
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-ia-industrielle-donnees-2026.html — A test plan for checking data quality, access permissions and recovery before rolling out industrial AI across sites.
 - https://ai.underside.be/en/article-ia-soins-supervision-humaine-2026.html — A test plan for rejecting AI suggestions, switching to manual work and tracing decisions before a healthcare pilot.
 - https://ai.underside.be/en/article-neptune-graph-sessions-cycle-vie-donnees-2026.html — Measure cold-start latency and verify data retention in an AI agent’s graph before an Odoo pilot.
 - https://ai.underside.be/en/article-ia-mesurer-delai-processus-2026.html — Measure end-to-end turnaround, queue time and rework before scaling AI automation.

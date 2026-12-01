@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Refreshed 2026-11-30: 466 public canonical URLs in the sitemap. -->
+<!-- Refreshed 2026-12-01: 468 public canonical URLs in the sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://ai.underside.be/article-ia-industrielle-donnees-2026.html</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-ia-industrielle-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-ia-industrielle-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-ia-industrielle-donnees-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.underside.be/en/article-ia-industrielle-donnees-2026.html</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-ia-industrielle-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-ia-industrielle-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-ia-industrielle-donnees-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-ia-soins-supervision-humaine-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/en/article-ia-soins-supervision-humaine-2026.html</loc><lastmod>2026-11-30</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-ia-soins-supervision-humaine-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/article-neptune-graph-sessions-cycle-vie-donnees-2026.html</loc><lastmod>2026-11-29</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-neptune-graph-sessions-cycle-vie-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-neptune-graph-sessions-cycle-vie-donnees-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-neptune-graph-sessions-cycle-vie-donnees-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -926,7 +928,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/" />
@@ -935,7 +937,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/" />
@@ -944,7 +946,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/actualites</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/actualites" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/actualites" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/actualites" />
@@ -953,7 +955,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/actualites</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/actualites" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/actualites" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/actualites" />
@@ -962,7 +964,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/blog" />
@@ -971,7 +973,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/blog" />
