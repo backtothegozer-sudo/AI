@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Canonical
 - https://ai.underside.be/
@@ -34,11 +34,12 @@ Last updated: 2026-12-02
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-02)
-- https://ai.underside.be/actualites — La France présente sa Stratégie électronique 2035. Suivre les démonstrateurs européens et comparer la consommation sur ses propres charges d’inférence.
-- https://ai.underside.be/en/actualites — France presents its Electronics Strategy 2035. Track European demonstrators and compare energy use on your own inference workloads.
+## Latest News / Dernière actualité (2026-12-03)
+- https://ai.underside.be/actualites — HPE étend ses outils d’exploitation du cloud souverain. Vérifier les accès aux journaux et tester la restauration des charges d’IA dans le périmètre contractuel.
+- https://ai.underside.be/en/actualites — HPE expands its tools for sovereign cloud operations. Check who can access logs and test AI workload recovery within the boundaries set by the contract.
 
 ## Articles (FR)
+- https://ai.underside.be/article-aws-context-definitions-metier-odoo-2026.html — Vérifier qu’un agent IA applique la bonne définition métier, cite la règle en vigueur et respecte le périmètre de chaque société dans Odoo Entreprise.
 - https://ai.underside.be/article-aws-agentcore-imputation-couts-odoo-2026.html — Relier les coûts des agents IA aux dossiers Odoo Entreprise, répartir les frais partagés et rapprocher les estimations de la facture.
 - https://ai.underside.be/article-ia-industrielle-donnees-2026.html — Un protocole pour vérifier la qualité des données, les droits et la reprise avant de déployer une IA industrielle sur plusieurs sites.
 - https://ai.underside.be/article-ia-soins-supervision-humaine-2026.html — Un protocole pour tester le refus d’une suggestion IA, la reprise manuelle et la traçabilité avant un pilote en établissement de santé.
@@ -268,6 +269,7 @@ Last updated: 2026-12-02
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-aws-context-definitions-metier-odoo-2026.html — Check that an AI agent applies the right business definition, cites the rule in force and respects each company’s access boundaries in Odoo Enterprise.
 - https://ai.underside.be/en/article-aws-agentcore-imputation-couts-odoo-2026.html — Link AI agent costs to Odoo Enterprise cases, allocate shared expenses and reconcile estimates against the invoice.
 - https://ai.underside.be/en/article-ia-industrielle-donnees-2026.html — A test plan for checking data quality, access permissions and recovery before rolling out industrial AI across sites.
 - https://ai.underside.be/en/article-ia-soins-supervision-humaine-2026.html — A test plan for rejecting AI suggestions, switching to manual work and tracing decisions before a healthcare pilot.
