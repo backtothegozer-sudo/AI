@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Canonical
 - https://ai.underside.be/
@@ -34,11 +34,12 @@ Last updated: 2026-12-06
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-06)
-- https://ai.underside.be/actualites — La Californie ouvre ChatGPT Enterprise à ses administrations éligibles. Chiffrer un pilote d’IA publique sur l’usage et le coût de la revue humaine.
-- https://ai.underside.be/en/actualites — California makes ChatGPT Enterprise available to eligible public agencies. Budget a public-sector AI pilot based on usage and the cost of human review.
+## Latest News / Dernière actualité (2026-12-07)
+- https://ai.underside.be/actualites — Ditchley publie les principes de Dumfries House sur l’IA. Désigner qui peut suspendre un usage de l’IA et consigner sa décision.
+- https://ai.underside.be/en/actualites — Ditchley publishes the Dumfries House Principles on AI. Assign someone the authority to suspend an AI workflow and record their decision.
 
 ## Articles (FR)
+- https://ai.underside.be/article-agent-ia-rapprochement-journaux-2026.html — Un exercice de recette pour relier les appels AWS aux décisions humaines et aux écritures d’un agent dans Odoo Entreprise.
 - https://ai.underside.be/article-aws-ai-factories-inference-sur-site-2026.html — Une recette pour vérifier les flux, les dépendances régionales et le comportement en cas de coupure avec l’inférence sur site.
 - https://ai.underside.be/article-ia-finance-test-reversibilite-2026.html — Un exercice de réversibilité pour vérifier les sources, les droits et la continuité d’un assistant documentaire en finance.
 - https://ai.underside.be/article-aws-context-definitions-metier-odoo-2026.html — Vérifier qu’un agent IA applique la bonne définition métier, cite la règle en vigueur et respecte le périmètre de chaque société dans Odoo Entreprise.
@@ -271,6 +272,7 @@ Last updated: 2026-12-06
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-agent-ia-rapprochement-journaux-2026.html — An acceptance test for linking AWS calls to human decisions and changes made by an agent in Odoo Enterprise.
 - https://ai.underside.be/en/article-aws-ai-factories-inference-sur-site-2026.html — A test plan for checking data flows, regional dependencies and outage behaviour with on-premises inference.
 - https://ai.underside.be/en/article-ia-finance-test-reversibilite-2026.html — A provider exit exercise to verify sources, access rights and continuity for a financial document assistant.
 - https://ai.underside.be/en/article-aws-context-definitions-metier-odoo-2026.html — Check that an AI agent applies the right business definition, cites the rule in force and respects each company’s access boundaries in Odoo Enterprise.
