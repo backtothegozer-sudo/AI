@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## Canonical
 - https://ai.underside.be/
@@ -34,11 +34,12 @@ Last updated: 2026-12-07
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-07)
-- https://ai.underside.be/actualites — Ditchley publie les principes de Dumfries House sur l’IA. Désigner qui peut suspendre un usage de l’IA et consigner sa décision.
-- https://ai.underside.be/en/actualites — Ditchley publishes the Dumfries House Principles on AI. Assign someone the authority to suspend an AI workflow and record their decision.
+## Latest News / Dernière actualité (2026-12-08)
+- https://ai.underside.be/actualites — La Banque de France propose de distinguer les services d’IA dans DORA. Repérer les services d’IA dans l’inventaire des prestataires et les relier aux processus qu’ils soutiennent.
+- https://ai.underside.be/en/actualites — Banque de France proposes a separate category for AI services under DORA. Identify AI services in the provider inventory and link them to the processes they support.
 
 ## Articles (FR)
+- https://ai.underside.be/article-ai-act-dossier-bac-a-sable-2026.html — Une méthode pour définir la question réglementaire, les essais et les preuves avant de candidater à un bac à sable de l’IA.
 - https://ai.underside.be/article-agent-ia-rapprochement-journaux-2026.html — Un exercice de recette pour relier les appels AWS aux décisions humaines et aux écritures d’un agent dans Odoo Entreprise.
 - https://ai.underside.be/article-aws-ai-factories-inference-sur-site-2026.html — Une recette pour vérifier les flux, les dépendances régionales et le comportement en cas de coupure avec l’inférence sur site.
 - https://ai.underside.be/article-ia-finance-test-reversibilite-2026.html — Un exercice de réversibilité pour vérifier les sources, les droits et la continuité d’un assistant documentaire en finance.
@@ -272,6 +273,7 @@ Last updated: 2026-12-07
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-ai-act-dossier-bac-a-sable-2026.html — A practical method for defining the regulatory question, tests and evidence before applying to an AI regulatory sandbox.
 - https://ai.underside.be/en/article-agent-ia-rapprochement-journaux-2026.html — An acceptance test for linking AWS calls to human decisions and changes made by an agent in Odoo Enterprise.
 - https://ai.underside.be/en/article-aws-ai-factories-inference-sur-site-2026.html — A test plan for checking data flows, regional dependencies and outage behaviour with on-premises inference.
 - https://ai.underside.be/en/article-ia-finance-test-reversibilite-2026.html — A provider exit exercise to verify sources, access rights and continuity for a financial document assistant.
