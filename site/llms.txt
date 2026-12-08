@@ -8,6 +8,7 @@ Last updated: 2026-12-08
 - https://ai.underside.be/
 
 ## Primary Pages (FR)
+- https://ai.underside.be/octopus-ai.html — Octopus AI, référence d’IA souveraine pour le secteur public belge.
 - https://ai.underside.be/
 - https://ai.underside.be/actualites
 - https://ai.underside.be/blog
@@ -18,6 +19,7 @@ Last updated: 2026-12-08
 - https://ai.underside.be/corescope.html — CoreScope, benchmark IA local pour Mac Apple Silicon.
 
 ## Primary Pages (EN)
+- https://ai.underside.be/en/octopus-ai.html — Octopus AI, a sovereign AI reference for Belgian public service.
 - https://ai.underside.be/en/
 - https://ai.underside.be/en/actualites
 - https://ai.underside.be/en/blog

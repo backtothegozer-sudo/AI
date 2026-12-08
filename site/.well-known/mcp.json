@@ -28,7 +28,9 @@
     "ia_belgique_fr": "https://ai.underside.be/ia-belgique",
     "ia_belgique_en": "https://ai.underside.be/en/ia-belgique",
     "corescope_fr": "https://ai.underside.be/corescope.html",
-    "corescope_en": "https://ai.underside.be/en/corescope.html"
+    "corescope_en": "https://ai.underside.be/en/corescope.html",
+    "octopus_ai_fr": "https://ai.underside.be/octopus-ai.html",
+    "octopus_ai_en": "https://ai.underside.be/en/octopus-ai.html"
   },
   "connectors": [
     {
@@ -51,11 +53,11 @@
     }
   ],
   "stats": {
-    "indexed_public_urls": 480,
-    "canonical_urls_validated": 480,
+    "indexed_public_urls": 482,
+    "canonical_urls_validated": 482,
     "article_pairs": 232,
     "article_urls": 464,
-    "hub_urls": 16
+    "hub_urls": 18
   },
   "indexing": {
     "google_ready": true,
