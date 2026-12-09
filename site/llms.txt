@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-08
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-08)
-- https://ai.underside.be/actualites — La Banque de France propose de distinguer les services d’IA dans DORA. Repérer les services d’IA dans l’inventaire des prestataires et les relier aux processus qu’ils soutiennent.
-- https://ai.underside.be/en/actualites — Banque de France proposes a separate category for AI services under DORA. Identify AI services in the provider inventory and link them to the processes they support.
+## Latest News / Dernière actualité (2026-12-09)
+- https://ai.underside.be/actualites — EuroHPC ouvre un appel pour une plateforme logicielle ouverte destinée aux AI Factories. Pour les entreprises belges et françaises, la portabilité des charges d’IA entre sites est un critère à inscrire dès maintenant dans les futurs cahiers des charges.
+- https://ai.underside.be/en/actualites — EuroHPC opens a call for an open software platform for its AI Factories. Belgian and French companies can specify portability of AI workloads across sites in future procurement requirements.
 
 ## Articles (FR)
+- https://ai.underside.be/article-google-cloud-alertes-metier-agents-2026.html — Un plan de recette pour détecter les écarts métier d’un agent IA, vérifier les alertes et protéger les traces dans Odoo Entreprise.
 - https://ai.underside.be/article-ai-act-dossier-bac-a-sable-2026.html — Une méthode pour définir la question réglementaire, les essais et les preuves avant de candidater à un bac à sable de l’IA.
 - https://ai.underside.be/article-agent-ia-rapprochement-journaux-2026.html — Un exercice de recette pour relier les appels AWS aux décisions humaines et aux écritures d’un agent dans Odoo Entreprise.
 - https://ai.underside.be/article-aws-ai-factories-inference-sur-site-2026.html — Une recette pour vérifier les flux, les dépendances régionales et le comportement en cas de coupure avec l’inférence sur site.
@@ -275,6 +276,7 @@ Last updated: 2026-12-08
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-google-cloud-alertes-metier-agents-2026.html — A test plan for detecting AI agent deviations from business rules, verifying alerts and protecting traces in Odoo Enterprise.
 - https://ai.underside.be/en/article-ai-act-dossier-bac-a-sable-2026.html — A practical method for defining the regulatory question, tests and evidence before applying to an AI regulatory sandbox.
 - https://ai.underside.be/en/article-agent-ia-rapprochement-journaux-2026.html — An acceptance test for linking AWS calls to human decisions and changes made by an agent in Odoo Enterprise.
 - https://ai.underside.be/en/article-aws-ai-factories-inference-sur-site-2026.html — A test plan for checking data flows, regional dependencies and outage behaviour with on-premises inference.
