@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-10
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-10)
-- https://ai.underside.be/actualites — La DINUM et la DITP signent deux accords-cadres avec Inria sur l’IA publique. Comparer la qualité et les ressources consommées sur un même cas d’usage avant de mutualiser un service d’IA publique.
-- https://ai.underside.be/en/actualites — DINUM and DITP sign two public-sector AI framework agreements with Inria. Compare quality and resource use on the same test case before sharing a public-sector AI service.
+## Latest News / Dernière actualité (2026-12-11)
+- https://ai.underside.be/actualites — Le Royaume-Uni prévoit une unité de réponse aux incidents liés aux agents IA. Tester le retrait des accès et la revue des dernières actions d’un agent avant sa remise en service.
+- https://ai.underside.be/en/actualites — The UK plans an incident response unit for AI agents. Test access revocation and review an agent’s recent actions before restoring it.
 
 ## Articles (FR)
+- https://ai.underside.be/article-dma-cloud-dependances-ia-2026.html — Une méthode pour chiffrer les dépendances d’un service d’IA avant de renouveler un contrat cloud en Belgique ou en France.
 - https://ai.underside.be/article-bull-senuna-inference-souveraine-2026.html — Une méthode pour vérifier le routage, les flux et le fonctionnement en cas de coupure avant de connecter un assistant IA à Odoo Entreprise.
 - https://ai.underside.be/article-google-cloud-alertes-metier-agents-2026.html — Un plan de recette pour détecter les écarts métier d’un agent IA, vérifier les alertes et protéger les traces dans Odoo Entreprise.
 - https://ai.underside.be/article-ai-act-dossier-bac-a-sable-2026.html — Une méthode pour définir la question réglementaire, les essais et les preuves avant de candidater à un bac à sable de l’IA.
@@ -277,6 +278,7 @@ Last updated: 2026-12-10
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-dma-cloud-dependances-ia-2026.html — A method for estimating the cost of AI service dependencies before renewing a cloud contract in Belgium or France.
 - https://ai.underside.be/en/article-bull-senuna-inference-souveraine-2026.html — A test plan for routing, data flows and outage behaviour before connecting an AI assistant to Odoo Enterprise.
 - https://ai.underside.be/en/article-google-cloud-alertes-metier-agents-2026.html — A test plan for detecting AI agent deviations from business rules, verifying alerts and protecting traces in Odoo Enterprise.
 - https://ai.underside.be/en/article-ai-act-dossier-bac-a-sable-2026.html — A practical method for defining the regulatory question, tests and evidence before applying to an AI regulatory sandbox.
