@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-11
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-11)
-- https://ai.underside.be/actualites — Le Royaume-Uni prévoit une unité de réponse aux incidents liés aux agents IA. Tester le retrait des accès et la revue des dernières actions d’un agent avant sa remise en service.
-- https://ai.underside.be/en/actualites — The UK plans an incident response unit for AI agents. Test access revocation and review an agent’s recent actions before restoring it.
+## Latest News / Dernière actualité (2026-12-12)
+- https://ai.underside.be/actualites — Google Workspace teste des agents d’équipe dotés de leur propre compte. Pour un pilote en Belgique ou en France, ouvrez un dossier de test à l’agent et vérifiez que les autres dossiers restent hors de sa portée.
+- https://ai.underside.be/en/actualites — Google Workspace previews team agents with their own accounts. For a pilot in Belgium or France, share a test folder with the agent and verify that other folders stay out of reach.
 
 ## Articles (FR)
+- https://ai.underside.be/article-ia-tester-influence-commerciale-2026.html — Un plan de recette pour repérer les recommandations biaisées et vérifier le transfert à un conseiller dans un assistant IA.
 - https://ai.underside.be/article-dma-cloud-dependances-ia-2026.html — Une méthode pour chiffrer les dépendances d’un service d’IA avant de renouveler un contrat cloud en Belgique ou en France.
 - https://ai.underside.be/article-bull-senuna-inference-souveraine-2026.html — Une méthode pour vérifier le routage, les flux et le fonctionnement en cas de coupure avant de connecter un assistant IA à Odoo Entreprise.
 - https://ai.underside.be/article-google-cloud-alertes-metier-agents-2026.html — Un plan de recette pour détecter les écarts métier d’un agent IA, vérifier les alertes et protéger les traces dans Odoo Entreprise.
@@ -278,6 +279,7 @@ Last updated: 2026-12-11
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-ia-tester-influence-commerciale-2026.html — An acceptance test plan for spotting biased recommendations and checking human handoffs in an AI assistant.
 - https://ai.underside.be/en/article-dma-cloud-dependances-ia-2026.html — A method for estimating the cost of AI service dependencies before renewing a cloud contract in Belgium or France.
 - https://ai.underside.be/en/article-bull-senuna-inference-souveraine-2026.html — A test plan for routing, data flows and outage behaviour before connecting an AI assistant to Odoo Enterprise.
 - https://ai.underside.be/en/article-google-cloud-alertes-metier-agents-2026.html — A test plan for detecting AI agent deviations from business rules, verifying alerts and protecting traces in Odoo Enterprise.
