@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-14
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-14)
-- https://ai.underside.be/actualites — Google Cloud ouvre des points d’accès européens pour Agent Identity. Pour un pilote en Belgique ou en France, vérifiez la destination des retours OAuth et de la récupération d’identifiants, puis contrôlez séparément où s’exécutent le modèle et les outils.
-- https://ai.underside.be/en/actualites — Google Cloud opens European endpoints for Agent Identity. For a pilot in Belgium or France, verify where OAuth callbacks and credential requests go, then check separately where the model and tools run.
+## Latest News / Dernière actualité (2026-12-15)
+- https://ai.underside.be/actualites — Dialogflow CX retire les secrets d’authentification des exports. En Belgique et en France, les équipes qui déploient des agents de service client devraient tester les appels à l’ERP après restauration et renouveler les secrets exposés dans les anciens exports.
+- https://ai.underside.be/en/actualites — Dialogflow CX removes embedded credentials from exports. Teams deploying customer service agents in Belgium and France should test ERP calls after a restore and rotate any credentials exposed in earlier exports.
 
 ## Articles (FR)
+- https://ai.underside.be/article-pyltech-agent-ia-marge-projet-odoo-2026.html — À partir du cas Pyl.Tech, comment vérifier une alerte de marge dans Odoo avant de préparer la facturation.
 - https://ai.underside.be/article-nist-sirmf-recette-agent-ia-2026.html — Une méthode pour approuver un agent IA à partir de tests sur ses droits, ses actions et sa mise à l’arrêt.
 - https://ai.underside.be/article-paname-confidentialite-modeles-2026.html — Une méthode pour encadrer un audit de mémorisation avant la mise en service d’un modèle d’IA adapté à des données métier.
 - https://ai.underside.be/article-ia-tester-influence-commerciale-2026.html — Un plan de recette pour repérer les recommandations biaisées et vérifier le transfert à un conseiller dans un assistant IA.
@@ -281,6 +282,7 @@ Last updated: 2026-12-14
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-pyltech-agent-ia-marge-projet-odoo-2026.html — How to verify a margin alert in Odoo before preparing an invoice, drawing on Pyl.Tech’s experience.
 - https://ai.underside.be/en/article-nist-sirmf-recette-agent-ia-2026.html — A process for approving an AI agent based on tests of its permissions, actions and shutdown procedure.
 - https://ai.underside.be/en/article-paname-confidentialite-modeles-2026.html — A framework for assessing memorisation risk before deploying an AI model fine-tuned on business data.
 - https://ai.underside.be/en/article-ia-tester-influence-commerciale-2026.html — An acceptance test plan for spotting biased recommendations and checking human handoffs in an AI assistant.
