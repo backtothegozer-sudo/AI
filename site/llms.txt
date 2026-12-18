@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-17
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-17)
-- https://ai.underside.be/actualites — AWS affine la répartition des coûts d’Amazon Bedrock par modèle. En Belgique et en France, si le support et les ventes utilisent le même modèle, la direction financière peut croiser le modèle avec une étiquette de service et vérifier les dépenses sans étiquette avant de les refacturer.
-- https://ai.underside.be/en/actualites — AWS adds model-level cost allocation rules for Amazon Bedrock. When sales and support use the same model, finance teams in Belgium and France can combine the model with a department tag and check untagged spending before charging costs back to each team.
+## Latest News / Dernière actualité (2026-12-18)
+- https://ai.underside.be/actualites — Amazon Connect étend le suivi des agents IA au chat en libre-service. En Belgique et en France, si un client ne reçoit pas le statut de sa commande, le support peut vérifier si le chat a atteint l’agent, puis distinguer un numéro de commande incorrect d’un délai d’attente dépassé lors de l’appel à l’ERP.
+- https://ai.underside.be/en/actualites — Amazon Connect extends AI agent tracing to self-service chat. When a customer cannot get an order status update, support teams in Belgium and France can check whether the chat reached the agent, then distinguish an incorrect order number from a timeout when calling the ERP.
 
 ## Articles (FR)
+- https://ai.underside.be/article-elastic-s3-acces-archives-agent-ia-2026.html — Un test sur des exports Odoo permet de vérifier quelles données passent de S3 au modèle et ce que les journaux conservent.
 - https://ai.underside.be/article-github-validation-correctifs-agent-ia-odoo-2026.html — Comment regrouper les alertes GitHub, tester un correctif sur un connecteur Odoo et décider quand clôturer chaque alerte.
 - https://ai.underside.be/article-openai-agents-ia-cout-ticket-resolu-odoo-2026.html — Comment interpréter les chiffres d’usage d’OpenAI et mesurer le coût des tickets résolus sans réouverture, revue humaine comprise.
 - https://ai.underside.be/article-pyltech-agent-ia-marge-projet-odoo-2026.html — À partir du cas Pyl.Tech, comment vérifier une alerte de marge dans Odoo avant de préparer la facturation.
@@ -284,6 +285,7 @@ Last updated: 2026-12-17
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-elastic-s3-acces-archives-agent-ia-2026.html — Use sample Odoo exports to check what reaches the model from S3 and what remains in the logs.
 - https://ai.underside.be/en/article-github-validation-correctifs-agent-ia-odoo-2026.html — How to group GitHub alerts, test a proposed fix on an Odoo connector and decide when to close each alert.
 - https://ai.underside.be/en/article-openai-agents-ia-cout-ticket-resolu-odoo-2026.html — How to interpret OpenAI’s usage figures and measure the cost of resolving tickets that stay closed, including human review.
 - https://ai.underside.be/en/article-pyltech-agent-ia-marge-projet-odoo-2026.html — How to verify a margin alert in Odoo before preparing an invoice, drawing on Pyl.Tech’s experience.
