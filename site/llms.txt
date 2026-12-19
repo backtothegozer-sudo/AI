@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-18
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-18)
-- https://ai.underside.be/actualites — Amazon Connect étend le suivi des agents IA au chat en libre-service. En Belgique et en France, si un client ne reçoit pas le statut de sa commande, le support peut vérifier si le chat a atteint l’agent, puis distinguer un numéro de commande incorrect d’un délai d’attente dépassé lors de l’appel à l’ERP.
-- https://ai.underside.be/en/actualites — Amazon Connect extends AI agent tracing to self-service chat. When a customer cannot get an order status update, support teams in Belgium and France can check whether the chat reached the agent, then distinguish an incorrect order number from a timeout when calling the ERP.
+## Latest News / Dernière actualité (2026-12-19)
+- https://ai.underside.be/actualites — UiPath annonce le retrait de Gemini 3.7 Flash dans Agents le 28 janvier 2027. En Belgique et en France, les équipes qui utilisent ce contrôle pour filtrer les réponses d’un agent devraient comparer les deux modèles sur les mêmes cas en français et en néerlandais. Examinez en priorité les réponses auparavant bloquées que le nouveau modèle accepte.
+- https://ai.underside.be/en/actualites — UiPath will retire Gemini 3.7 Flash in Agents on January 28, 2027. Teams in Belgium and France that use this guardrail to screen agent responses should compare both models on the same French and Dutch test cases. Start with responses that the old model blocked and the new one accepts.
 
 ## Articles (FR)
+- https://ai.underside.be/article-databricks-suspension-service-mcp-odoo-2026.html — Comment tester la suspension dans Unity Gateway, repérer les accès directs et éviter de créer deux fois une commande dans Odoo à la reprise.
 - https://ai.underside.be/article-elastic-s3-acces-archives-agent-ia-2026.html — Un test sur des exports Odoo permet de vérifier quelles données passent de S3 au modèle et ce que les journaux conservent.
 - https://ai.underside.be/article-github-validation-correctifs-agent-ia-odoo-2026.html — Comment regrouper les alertes GitHub, tester un correctif sur un connecteur Odoo et décider quand clôturer chaque alerte.
 - https://ai.underside.be/article-openai-agents-ia-cout-ticket-resolu-odoo-2026.html — Comment interpréter les chiffres d’usage d’OpenAI et mesurer le coût des tickets résolus sans réouverture, revue humaine comprise.
@@ -285,6 +286,7 @@ Last updated: 2026-12-18
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-databricks-suspension-service-mcp-odoo-2026.html — Test suspension in Unity Gateway, identify direct access paths and avoid creating duplicate orders in Odoo when service resumes.
 - https://ai.underside.be/en/article-elastic-s3-acces-archives-agent-ia-2026.html — Use sample Odoo exports to check what reaches the model from S3 and what remains in the logs.
 - https://ai.underside.be/en/article-github-validation-correctifs-agent-ia-odoo-2026.html — How to group GitHub alerts, test a proposed fix on an Odoo connector and decide when to close each alert.
 - https://ai.underside.be/en/article-openai-agents-ia-cout-ticket-resolu-odoo-2026.html — How to interpret OpenAI’s usage figures and measure the cost of resolving tickets that stay closed, including human review.
