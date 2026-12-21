@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-20
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-20)
-- https://ai.underside.be/actualites — ChatGPT Enterprise teste la connexion automatique aux plugins. En Belgique et en France, les équipes informatiques peuvent tester deux comptes de filiales différentes avant de généraliser la connexion. Vérifiez que chacun retrouve son propre dossier de projet et ne peut pas consulter celui de l’autre filiale.
-- https://ai.underside.be/en/actualites — ChatGPT Enterprise rolls out automatic plugin sign-in in beta. IT teams in Belgium and France can test two accounts from different subsidiaries before a wider rollout. Check that each user can retrieve their own project folder and cannot access the other subsidiary’s folder.
+## Latest News / Dernière actualité (2026-12-21)
+- https://ai.underside.be/actualites — ChatGPT Enterprise accepte plusieurs fournisseurs d’identité pour la connexion unique. Lors d’une fusion entre une entreprise belge et une entreprise française, testez la connexion à ChatGPT et à la plateforme API séparément. Vérifiez avec un compte de chaque société que seuls les fournisseurs prévus sont proposés.
+- https://ai.underside.be/en/actualites — ChatGPT Enterprise supports multiple identity providers for single sign-on. When a Belgian and a French company merge, test sign-in to ChatGPT and the API Platform separately. Use an account from each company to check that users see only the intended providers.
 
 ## Articles (FR)
+- https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud permet de tester une règle sur les appels MCP. Deux demandes de 300 € illustrent pourquoi il faut aussi vérifier le cumul dans Odoo.
 - https://ai.underside.be/article-aws-sagemaker-latence-devis-odoo-2026.html — Comment utiliser les seuils de SageMaker AI et mesurer le délai entre le clic du commercial et l’affichage d’un devis vérifiable dans Odoo.
 - https://ai.underside.be/article-databricks-suspension-service-mcp-odoo-2026.html — Comment tester la suspension dans Unity Gateway, repérer les accès directs et éviter de créer deux fois une commande dans Odoo à la reprise.
 - https://ai.underside.be/article-elastic-s3-acces-archives-agent-ia-2026.html — Un test sur des exports Odoo permet de vérifier quelles données passent de S3 au modèle et ce que les journaux conservent.
@@ -287,6 +288,7 @@ Last updated: 2026-12-20
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud lets teams test a rule on MCP calls. Two €300 requests show why Odoo also needs to check the running total for each invoice.
 - https://ai.underside.be/en/article-aws-sagemaker-latence-devis-odoo-2026.html — Use SageMaker AI performance targets to measure inference time, then track how long sales staff wait for a draft quote they can check in Odoo.
 - https://ai.underside.be/en/article-databricks-suspension-service-mcp-odoo-2026.html — Test suspension in Unity Gateway, identify direct access paths and avoid creating duplicate orders in Odoo when service resumes.
 - https://ai.underside.be/en/article-elastic-s3-acces-archives-agent-ia-2026.html — Use sample Odoo exports to check what reaches the model from S3 and what remains in the logs.
