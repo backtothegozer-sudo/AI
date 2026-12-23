@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Refreshed 2026-12-22: 510 public canonical URLs in the sitemap. -->
+<!-- Refreshed 2026-12-23: 512 public canonical URLs in the sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://ai.underside.be/octopus-ai.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/octopus-ai.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/octopus-ai.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/octopus-ai.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/en/octopus-ai.html</loc><lastmod>2026-12-08</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/octopus-ai.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/octopus-ai.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/octopus-ai.html" /><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/en/article-gpt-ada-tests-repetes-factures-odoo-2026.html</loc><lastmod>2026-12-22</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/article-google-cloud-mcp-remboursements-odoo-2026.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html" /><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -970,7 +972,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/" />
@@ -979,7 +981,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/" />
@@ -988,7 +990,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/actualites</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/actualites" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/actualites" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/actualites" />
@@ -997,7 +999,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/actualites</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/actualites" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/actualites" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/actualites" />
@@ -1006,7 +1008,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/blog" />
@@ -1015,7 +1017,7 @@
   </url>
   <url>
     <loc>https://ai.underside.be/en/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://ai.underside.be/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.underside.be/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.underside.be/blog" />

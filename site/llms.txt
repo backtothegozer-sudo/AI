@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-22
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-22)
-- https://ai.underside.be/actualites — AWS regroupe le suivi d’Ops Agent dans Cloud Intelligence Dashboards. Pour un groupe présent en Belgique et en France, comparez les comptes couverts avec l’inventaire des deux filiales avant d’interpréter une absence d’activité.
-- https://ai.underside.be/en/actualites — AWS brings Ops Agent usage tracking to Cloud Intelligence Dashboards. For a group operating in Belgium and France, compare the accounts covered with both subsidiaries’ inventories before interpreting a lack of activity.
+## Latest News / Dernière actualité (2026-12-23)
+- https://ai.underside.be/actualites — Google Cloud ouvre en préversion l’historique des métadonnées de Knowledge Catalog. Si un assistant IA confond les stocks belge et français, comparez les descriptions des tables avant et après la première réponse erronée. Après correction, reposez la même question pour chaque entrepôt.
+- https://ai.underside.be/en/actualites — Google Cloud previews metadata change history in Knowledge Catalog. If an AI assistant mixes up Belgian and French inventory, compare table descriptions before and after the first incorrect answer. After correcting any errors, repeat the question for each warehouse.
 
 ## Articles (FR)
+- https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html — Avant de publier une recommandation BigQuery, testez deux filiales dont les erreurs se compensent. Le total du groupe peut masquer un avoir mal attribué.
 - https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html — OpenAI mesure la résistance de GPT-Ada sur cinq essais. Dans Odoo, vérifiez séparément la saisie de la facture et la protection des coordonnées bancaires.
 - https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud permet de tester une règle sur les appels MCP. Deux demandes de 300 € illustrent pourquoi il faut aussi vérifier le cumul dans Odoo.
 - https://ai.underside.be/article-aws-sagemaker-latence-devis-odoo-2026.html — Comment utiliser les seuils de SageMaker AI et mesurer le délai entre le clic du commercial et l’affichage d’un devis vérifiable dans Odoo.
@@ -289,6 +290,7 @@ Last updated: 2026-12-22
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html — Before publishing a change suggested by BigQuery, test two subsidiaries with offsetting errors. A correct group total can hide a misallocated credit note.
 - https://ai.underside.be/en/article-gpt-ada-tests-repetes-factures-odoo-2026.html — OpenAI tests GPT-Ada over five attempts. In Odoo, assess invoice entry and protection of supplier bank details separately.
 - https://ai.underside.be/en/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud lets teams test a rule on MCP calls. Two €300 requests show why Odoo also needs to check the running total for each invoice.
 - https://ai.underside.be/en/article-aws-sagemaker-latence-devis-odoo-2026.html — Use SageMaker AI performance targets to measure inference time, then track how long sales staff wait for a draft quote they can check in Odoo.
