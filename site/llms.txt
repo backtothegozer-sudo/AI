@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-23
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-23)
-- https://ai.underside.be/actualites — Google Cloud ouvre en préversion l’historique des métadonnées de Knowledge Catalog. Si un assistant IA confond les stocks belge et français, comparez les descriptions des tables avant et après la première réponse erronée. Après correction, reposez la même question pour chaque entrepôt.
-- https://ai.underside.be/en/actualites — Google Cloud previews metadata change history in Knowledge Catalog. If an AI assistant mixes up Belgian and French inventory, compare table descriptions before and after the first incorrect answer. After correcting any errors, repeat the question for each warehouse.
+## Latest News / Dernière actualité (2026-12-24)
+- https://ai.underside.be/actualites — Gemini Helium for cyber ne propose pas de traitement en Europe. Si votre entreprise en Belgique ou en France exige un traitement dans l’UE, excluez les journaux d’incident concernés de tout essai de ce modèle, même via le point d’accès global.
+- https://ai.underside.be/en/actualites — Gemini Helium for cyber launches without a European processing option. If your company in Belgium or France requires EU processing, keep the affected incident logs out of any trial of this model, even when using the global endpoint.
 
 ## Articles (FR)
+- https://ai.underside.be/article-alloydb-tri-tickets-odoo-2026.html — Quand AlloyDB filtre des tickets Odoo, un modèle distant peut intervenir dès l’entraînement. Vérifiez aussi ce qui se passe si le délai d’attente expire.
 - https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html — Avant de publier une recommandation BigQuery, testez deux filiales dont les erreurs se compensent. Le total du groupe peut masquer un avoir mal attribué.
 - https://ai.underside.be/article-gpt-ada-tests-repetes-factures-odoo-2026.html — OpenAI mesure la résistance de GPT-Ada sur cinq essais. Dans Odoo, vérifiez séparément la saisie de la facture et la protection des coordonnées bancaires.
 - https://ai.underside.be/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud permet de tester une règle sur les appels MCP. Deux demandes de 300 € illustrent pourquoi il faut aussi vérifier le cumul dans Odoo.
@@ -290,6 +291,7 @@ Last updated: 2026-12-23
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-alloydb-tri-tickets-odoo-2026.html — AlloyDB can call a remote model while training a local filter for Odoo tickets. Test what happens when the training wait time expires, too.
 - https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html — Before publishing a change suggested by BigQuery, test two subsidiaries with offsetting errors. A correct group total can hide a misallocated credit note.
 - https://ai.underside.be/en/article-gpt-ada-tests-repetes-factures-odoo-2026.html — OpenAI tests GPT-Ada over five attempts. In Odoo, assess invoice entry and protection of supplier bank details separately.
 - https://ai.underside.be/en/article-google-cloud-mcp-remboursements-odoo-2026.html — Google Cloud lets teams test a rule on MCP calls. Two €300 requests show why Odoo also needs to check the running total for each invoice.
