@@ -2,7 +2,7 @@
 
 > Site vitrine et éditorial sur l'IA souveraine pour les entreprises, avec contenu en français et en anglais.
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 ## Canonical
 - https://ai.underside.be/
@@ -36,11 +36,12 @@ Last updated: 2026-12-25
 - https://ai.underside.be/llms.txt
 - https://ai.underside.be/google7af869e5e0e8f999.html
 
-## Latest News / Dernière actualité (2026-12-25)
-- https://ai.underside.be/actualites — OpenAI mettra fin au support de ChatGPT et de Codex sur Mac Intel le 15 janvier 2027. Pour les parcs Mac en Belgique et en France, distinguez les Mac Intel des Mac à puce Apple qui exécutent une version Intel. Sur ces derniers, installez la version native sans changer de matériel.
-- https://ai.underside.be/en/actualites — OpenAI will end support for ChatGPT and Codex on Intel Macs on January 15, 2027. For Mac fleets in Belgium and France, distinguish Intel Macs from Apple silicon Macs running Intel builds. On the latter, install the native build without replacing the hardware.
+## Latest News / Dernière actualité (2026-12-26)
+- https://ai.underside.be/actualites — Claude 5.6 peut transférer certaines demandes à un modèle antérieur. En Belgique et en France, si votre procédure exige une version précise, consignez le modèle demandé et tout avis de redirection. Si vous ne pouvez pas confirmer la version utilisée, faites relire le résultat avant validation.
+- https://ai.underside.be/en/actualites — Claude 5.6 can route some requests to an earlier model. In Belgium and France, if your process requires a specific version, record the requested model and any routing notice. If you cannot confirm which version ran, have someone review the result before sign-off.
 
 ## Articles (FR)
+- https://ai.underside.be/article-gemini-controle-envoi-fournisseurs-2026.html — Un filtre peut signaler un risque sans bloquer le document. Trois tests pour vérifier ce que Gemini peut lire et envoyer au nom des achats.
 - https://ai.underside.be/article-chatgpt-dot-reunions-devis-odoo-2026.html — Un client demande une remise de 5 %. Comment vérifier que l’assistant a bien distingué la demande de l’accord avant de modifier le devis dans Odoo ?
 - https://ai.underside.be/article-alloydb-tri-tickets-odoo-2026.html — Quand AlloyDB filtre des tickets Odoo, un modèle distant peut intervenir dès l’entraînement. Vérifiez aussi ce qui se passe si le délai d’attente expire.
 - https://ai.underside.be/article-bigquery-agent-ventes-nettes-odoo-2026.html — Avant de publier une recommandation BigQuery, testez deux filiales dont les erreurs se compensent. Le total du groupe peut masquer un avoir mal attribué.
@@ -292,6 +293,7 @@ Last updated: 2026-12-25
 - https://ai.underside.be/article-consilium-2026.html
 
 ## Articles (EN)
+- https://ai.underside.be/en/article-gemini-controle-envoi-fournisseurs-2026.html — A filter can flag a risk and still let a document through. Three tests to check what Gemini can read and send on behalf of procurement.
 - https://ai.underside.be/en/article-chatgpt-dot-reunions-devis-odoo-2026.html — A customer asks for a 5% discount. How can you check that the assistant distinguished a request from an approval before anyone changes the Odoo quote?
 - https://ai.underside.be/en/article-alloydb-tri-tickets-odoo-2026.html — AlloyDB can call a remote model while training a local filter for Odoo tickets. Test what happens when the training wait time expires, too.
 - https://ai.underside.be/en/article-bigquery-agent-ventes-nettes-odoo-2026.html — Before publishing a change suggested by BigQuery, test two subsidiaries with offsetting errors. A correct group total can hide a misallocated credit note.
